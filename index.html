@@ -8,19 +8,20 @@
 <style>
 :root{--green:#39ff14;--green2:#00e676;--purple:#9146ff;--purple2:#5b21b6;--bg:#0d0518;--card:#1a0b2e;--text:#f5f0ff}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(1000px 600px at 80% -10%,#3b1470 0,transparent 60%),radial-gradient(800px 500px at 10% 0,#063d1e 0,transparent 55%),var(--bg);color:var(--text);line-height:1.55}
-a{color:inherit} .wrap{max-width:920px;margin:0 auto;padding:24px 18px 56px}
+a{color:inherit}.wrap{max-width:920px;margin:0 auto;padding:24px 18px 56px}
 .hero{position:relative;border:1px solid #3a1a66;border-radius:24px;padding:28px 22px;background:linear-gradient(160deg,rgba(145,70,255,.28),rgba(0,0,0,.25)),linear-gradient(180deg,#1e073d,#12041f);overflow:hidden}
 .badge{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--green);color:var(--green);border-radius:999px;padding:6px 14px;font-weight:800;letter-spacing:.04em;font-size:14px;background:rgba(0,0,0,.45)}
 .dot{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
 h1{font-size:clamp(44px,9vw,84px);line-height:.95;margin:18px 0 8px;letter-spacing:.02em}h1 .g{color:var(--green)}h1 .p{color:#c084fc;text-shadow:0 0 22px rgba(145,70,255,.8)}
 .sub{font-size:20px;font-weight:800}.sub .c{color:#c084fc}.sub .s{color:var(--green)}
-.panda{font-size:92px;float:right;filter:drop-shadow(0 10px 24px rgba(0,0,0,.6))}
+.panda-img{float:right;width:190px;max-width:42%;height:auto;border-radius:18px;margin:0 0 12px 16px;box-shadow:0 12px 32px rgba(0,0,0,.65);border:2px solid rgba(145,70,255,.65);background:#160a2b}
 .tags{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}.tag{border:1px solid var(--purple);border-radius:999px;padding:7px 14px;font-weight:700;background:rgba(145,70,255,.15)}
 .btn{display:inline-block;text-decoration:none;font-weight:900;border-radius:999px;padding:14px 22px;margin:6px 8px 6px 0;border:2px solid transparent}
 .btn-twitch{background:linear-gradient(90deg,var(--green),#b388ff);color:#14002b}.btn-discord{border-color:#c084fc;color:#fff;background:rgba(145,70,255,.12)}
 section{margin-top:34px}h2{letter-spacing:.08em;font-size:26px;margin:0 0 6px}h2 span{color:var(--green)}
 .lead{opacity:.92}.next{background:var(--card);border:1px solid #3a1a66;border-radius:18px;padding:18px;margin-top:18px}
-.count{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}.cell{min-width:78px;text-align:center;border:1px solid var(--green2);border-radius:14px;padding:10px;background:#0a0614}.cell b{display:block;font-size:30px;color:var(--green)}.cell small{letter-spacing:.15em;opacity:.8}
+.countdown-big{font-size:clamp(34px,7vw,52px);font-weight:900;letter-spacing:.06em;color:var(--green);font-variant-numeric:tabular-nums;margin-top:8px}
+.countdown-big.live{color:#fff;text-shadow:0 0 18px var(--green)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
 .card{background:var(--card);border:1px solid #3a1a66;border-radius:18px;padding:18px}.card h3{margin:0 0 6px;color:var(--green)}
 .links a{display:block;text-decoration:none;background:var(--card);border:1px solid #3a1a66;border-radius:16px;padding:16px 18px;margin:10px 0;font-weight:800}.links a:hover{border-color:var(--green)}.links small{display:block;font-weight:500;opacity:.85;margin-top:3px}
@@ -28,20 +29,21 @@ section{margin-top:34px}h2{letter-spacing:.08em;font-size:26px;margin:0 0 6px}h2
 .player iframe{width:100%;height:100%;border:0;border-radius:18px}
 button.play{background:linear-gradient(90deg,var(--green),#b388ff);color:#14002b;border:0;border-radius:999px;padding:14px 22px;font-weight:900;font-size:16px;cursor:pointer}
 .note18{border:1px solid #facc15;background:rgba(250,204,21,.08);border-radius:16px;padding:16px;margin-top:14px}footer{margin-top:40px;text-align:center;opacity:.9}.social a{margin:0 10px;font-weight:800;color:var(--green)}
+@media(max-width:560px){.panda-img{width:140px}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header class="hero">
 <span class="badge"><span class="dot"></span> LIVE &nbsp; Mon / Wed / Fri &middot; 6&ndash;8pm SAST</span>
-<div class="panda" aria-hidden="true">&#128060;</div>
+<img class="panda-img" src="joker-panda-full.png" alt="GIELIEGIF Joker panda in a top hat, purple Joker suit and green waistcoat">
 <h1><span class="p">GIELIE</span><span class="g">GIF</span></h1>
 <div class="sub">SA FPS Streamer &mdash; Gaming <span class="c">Chaos</span><br><span class="s">Shenanigans</span></div>
 <p>South African FPS chaos with the crew: epic plays, questionable decisions, and GIELIEGIF running the show. Pull in, say hello in chat, and follow the chaos.</p>
 <div class="tags"><span class="tag">Warzone</span><span class="tag">Gray Zone Warfare</span><span class="tag">New-game try-outs with the crew</span></div>
 <a class="btn btn-twitch" href="https://twitch.tv/gieliegif_" target="_blank" rel="noopener">Follow on Twitch</a>
 <a class="btn btn-discord" href="https://discord.gg/PnNw9MvkQ" target="_blank" rel="noopener">Join the Discord</a>
-<div class="next"><strong>NEXT STREAM</strong><div id="nextText">Loading next stream&hellip;</div><div class="count"><div class="cell"><b id="d">0</b><small>DAYS</small></div><div class="cell"><b id="h">00</b><small>HOURS</small></div><div class="cell"><b id="m">00</b><small>MINS</small></div><div class="cell"><b id="s">00</b><small>SECS</small></div></div></div>
+<div class="next"><strong>NEXT STREAM</strong><div id="nextText">Loading next stream&hellip;</div><div id="countdown" class="countdown-big">--:--:--</div></div>
 </header>
 <main>
 <section><h2>WATCH <span>LIVE</span></h2><p class="lead">The stream, right here. Live Monday, Wednesday and Friday from 6&ndash;8pm SAST &mdash; Warzone, Gray Zone Warfare, and new-game try-outs with the crew.</p><p><strong>GIELIEGIF on Twitch</strong> &middot; Mon / Wed / Fri &middot; 6&ndash;8pm SAST &middot; as <strong>gieliegif_</strong>. Press play to load the player here (it only loads when you click), or open the channel on Twitch.</p><div class="player" id="playerBox"><div><p>&#9654; Stream loads only when you press play.</p><button class="play" id="playBtn" type="button">Play stream here</button><p><a href="https://twitch.tv/gieliegif_" target="_blank" rel="noopener">Open on Twitch</a></p></div></div><p>Stream offline, or the player will not load? No stress &mdash; <a href="https://twitch.tv/gieliegif_" target="_blank" rel="noopener">watch on Twitch</a> instead, and follow so you do not miss the next round of chaos.</p></section>
@@ -68,18 +70,35 @@ button.play{background:linear-gradient(90deg,var(--green),#b388ff);color:#14002b
 </div>
 <script>
 (function(){
-function nextStream(){
-var now=new Date();var offset=2*60;var utc=now.getTime()+(now.getTimezoneOffset()*60000);var sast=new Date(utc+(offset*60000));
-var days=[1,3,5];var labels=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
-for(var add=0;add<8;add++){var d=new Date(sast);d.setDate(sast.getDate()+add);d.setHours(18,0,0,0);if(days.indexOf(d.getDay())>-1 && d>sast){return {date:d,utcTime:d.getTime()-(2*60*60000)};}}
-return null;}
+var DAYS=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+var MONTHS=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 function pad(n){return (n<10?"0":"")+n;}
-function tick(){var n=nextStream();if(!n)return;var diff=n.utcTime-Date.now();if(diff<0)diff=0;
-var dayNames=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
-var isToday=new Date().toDateString()===new Date(n.utcTime).toDateString();
-var d=n.date;var nice=dayNames[d.getDay()]+" "+d.getDate()+" "+d.toLocaleString("en",{month:"short"})+" \u00b7 6:00pm SAST";
-document.getElementById("nextText").textContent=(isToday?"Today ":nice)+" \u00b7 "+nice;
-var sec=Math.floor(diff/1000);document.getElementById("d").textContent=Math.floor(sec/86400);document.getElementById("h").textContent=pad(Math.floor(sec%86400/3600));document.getElementById("m").textContent=pad(Math.floor(sec%3600/60));document.getElementById("s").textContent=pad(sec%60);}
+function nextStream(nowMs){
+var sastNow=new Date(nowMs+2*3600*1000);
+var y=sastNow.getUTCFullYear(),mo=sastNow.getUTCMonth(),d=sastNow.getUTCDate(),dow=sastNow.getUTCDay();
+for(var add=0;add<8;add++){
+var candDow=(dow+add)%7;
+if(candDow!==1&&candDow!==3&&candDow!==5)continue;
+var start=Date.UTC(y,mo,d+add,16,0,0);
+var end=start+2*3600*1000;
+if(nowMs>=start&&nowMs<end)return{live:true,start:start,end:end};
+if(start>nowMs)return{live:false,start:start,end:end};
+}
+return null;}
+function tick(){
+var now=Date.now();var n=nextStream(now);if(!n)return;
+var cd=document.getElementById("countdown");var nt=document.getElementById("nextText");
+var sastStart=new Date(n.start+2*3600*1000);
+var label=DAYS[sastStart.getUTCDay()]+" "+sastStart.getUTCDate()+" "+MONTHS[sastStart.getUTCMonth()]+" \u00b7 6:00pm SAST";
+var sastToday=new Date(now+2*3600*1000);
+var isToday=sastStart.getUTCFullYear()===sastToday.getUTCFullYear()&&sastStart.getUTCMonth()===sastToday.getUTCMonth()&&sastStart.getUTCDate()===sastToday.getUTCDate();
+if(n.live){cd.textContent="LIVE NOW";cd.className="countdown-big live";nt.textContent="Live now \u00b7 "+label+" \u2013 8:00pm SAST";return;}
+cd.className="countdown-big";
+var diff=Math.max(0,n.start-now);var sec=Math.floor(diff/1000);
+var days=Math.floor(sec/86400);var h=Math.floor(sec%86400/3600);var m=Math.floor(sec%3600/60);var s=sec%60;
+cd.textContent=(days>0?days+"d ":"")+pad(h)+":"+pad(m)+":"+pad(s);
+nt.textContent=(isToday?"Today \u00b7 "+label:label);
+}
 tick();setInterval(tick,1000);
 document.getElementById("playBtn").addEventListener("click",function(){
 var box=document.getElementById("playerBox");box.innerHTML="";
