@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GIELIEGIF Hub — SA FPS Streamer</title>
+<meta name="description" content="GIELIEGIF link hub. South African FPS chaos with the crew. Live Mon/Wed/Fri 6-8pm SAST — Warzone and Gray Zone Warfare.">
+<style>
+:root{--green:#39ff14;--green2:#00e676;--purple:#9146ff;--purple2:#5b21b6;--bg:#0d0518;--card:#1a0b2e;--text:#f5f0ff}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(1000px 600px at 80% -10%,#3b1470 0,transparent 60%),radial-gradient(800px 500px at 10% 0,#063d1e 0,transparent 55%),var(--bg);color:var(--text);line-height:1.55}
+a{color:inherit} .wrap{max-width:920px;margin:0 auto;padding:24px 18px 56px}
+.hero{position:relative;border:1px solid #3a1a66;border-radius:24px;padding:28px 22px;background:linear-gradient(160deg,rgba(145,70,255,.28),rgba(0,0,0,.25)),linear-gradient(180deg,#1e073d,#12041f);overflow:hidden}
+.badge{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--green);color:var(--green);border-radius:999px;padding:6px 14px;font-weight:800;letter-spacing:.04em;font-size:14px;background:rgba(0,0,0,.45)}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+h1{font-size:clamp(44px,9vw,84px);line-height:.95;margin:18px 0 8px;letter-spacing:.02em}h1 .g{color:var(--green)}h1 .p{color:#c084fc;text-shadow:0 0 22px rgba(145,70,255,.8)}
+.sub{font-size:20px;font-weight:800}.sub .c{color:#c084fc}.sub .s{color:var(--green)}
+.panda{font-size:92px;float:right;filter:drop-shadow(0 10px 24px rgba(0,0,0,.6))}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}.tag{border:1px solid var(--purple);border-radius:999px;padding:7px 14px;font-weight:700;background:rgba(145,70,255,.15)}
+.btn{display:inline-block;text-decoration:none;font-weight:900;border-radius:999px;padding:14px 22px;margin:6px 8px 6px 0;border:2px solid transparent}
+.btn-twitch{background:linear-gradient(90deg,var(--green),#b388ff);color:#14002b}.btn-discord{border-color:#c084fc;color:#fff;background:rgba(145,70,255,.12)}
+section{margin-top:34px}h2{letter-spacing:.08em;font-size:26px;margin:0 0 6px}h2 span{color:var(--green)}
+.lead{opacity:.92}.next{background:var(--card);border:1px solid #3a1a66;border-radius:18px;padding:18px;margin-top:18px}
+.count{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}.cell{min-width:78px;text-align:center;border:1px solid var(--green2);border-radius:14px;padding:10px;background:#0a0614}.cell b{display:block;font-size:30px;color:var(--green)}.cell small{letter-spacing:.15em;opacity:.8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
+.card{background:var(--card);border:1px solid #3a1a66;border-radius:18px;padding:18px}.card h3{margin:0 0 6px;color:var(--green)}
+.links a{display:block;text-decoration:none;background:var(--card);border:1px solid #3a1a66;border-radius:16px;padding:16px 18px;margin:10px 0;font-weight:800}.links a:hover{border-color:var(--green)}.links small{display:block;font-weight:500;opacity:.85;margin-top:3px}
+.player{aspect-ratio:16/9;background:#000;border:1px solid #3a1a66;border-radius:18px;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;margin-top:12px}
+.player iframe{width:100%;height:100%;border:0;border-radius:18px}
+button.play{background:linear-gradient(90deg,var(--green),#b388ff);color:#14002b;border:0;border-radius:999px;padding:14px 22px;font-weight:900;font-size:16px;cursor:pointer}
+.note18{border:1px solid #facc15;background:rgba(250,204,21,.08);border-radius:16px;padding:16px;margin-top:14px}footer{margin-top:40px;text-align:center;opacity:.9}.social a{margin:0 10px;font-weight:800;color:var(--green)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<span class="badge"><span class="dot"></span> LIVE &nbsp; Mon / Wed / Fri &middot; 6&ndash;8pm SAST</span>
+<div class="panda" aria-hidden="true">&#128060;</div>
+<h1><span class="p">GIELIE</span><span class="g">GIF</span></h1>
+<div class="sub">SA FPS Streamer &mdash; Gaming <span class="c">Chaos</span><br><span class="s">Shenanigans</span></div>
+<p>South African FPS chaos with the crew: epic plays, questionable decisions, and GIELIEGIF running the show. Pull in, say hello in chat, and follow the chaos.</p>
+<div class="tags"><span class="tag">Warzone</span><span class="tag">Gray Zone Warfare</span><span class="tag">New-game try-outs with the crew</span></div>
+<a class="btn btn-twitch" href="https://twitch.tv/gieliegif_" target="_blank" rel="noopener">Follow on Twitch</a>
+<a class="btn btn-discord" href="https://discord.gg/PnNw9MvkQ" target="_blank" rel="noopener">Join the Discord</a>
+<div class="next"><strong>NEXT STREAM</strong><div id="nextText">Loading next stream&hellip;</div><div class="count"><div class="cell"><b id="d">0</b><small>DAYS</small></div><div class="cell"><b id="h">00</b><small>HOURS</small></div><div class="cell"><b id="m">00</b><small>MINS</small></div><div class="cell"><b id="s">00</b><small>SECS</small></div></div></div>
+</header>
+<main>
+<section><h2>WATCH <span>LIVE</span></h2><p class="lead">The stream, right here. Live Monday, Wednesday and Friday from 6&ndash;8pm SAST &mdash; Warzone, Gray Zone Warfare, and new-game try-outs with the crew.</p><p><strong>GIELIEGIF on Twitch</strong> &middot; Mon / Wed / Fri &middot; 6&ndash;8pm SAST &middot; as <strong>gieliegif_</strong>. Press play to load the player here (it only loads when you click), or open the channel on Twitch.</p><div class="player" id="playerBox"><div><p>&#9654; Stream loads only when you press play.</p><button class="play" id="playBtn" type="button">Play stream here</button><p><a href="https://twitch.tv/gieliegif_" target="_blank" rel="noopener">Open on Twitch</a></p></div></div><p>Stream offline, or the player will not load? No stress &mdash; <a href="https://twitch.tv/gieliegif_" target="_blank" rel="noopener">watch on Twitch</a> instead, and follow so you do not miss the next round of chaos.</p></section>
+<section><h2>FIND <span>GIELIEGIF</span></h2><p class="lead">Everywhere the chaos lives &mdash; streams, clips, videos and the crew hangout.</p><div class="links">
+<a href="https://twitch.tv/gieliegif_" target="_blank" rel="noopener">Follow on Twitch<small>twitch.tv/gieliegif_ &mdash; watch live Mon / Wed / Fri</small></a>
+<a href="https://www.tiktok.com/@gieliegif1" target="_blank" rel="noopener">TikTok<small>@gieliegif1 &mdash; clips &amp; funny moments</small></a>
+<a href="https://www.youtube.com/@gieliegif_ytt" target="_blank" rel="noopener">YouTube<small>@gieliegif_ytt &mdash; VODs, Shorts &amp; highlights</small></a>
+<a href="https://discord.gg/PnNw9MvkQ" target="_blank" rel="noopener">Join the Discord<small>Hang out with the crew between streams</small></a>
+</div></section>
+<section><h2>STREAM <span>SCHEDULE</span></h2><p class="lead">Three nights a week, 6&ndash;8pm South African time (SAST). Same GIELIEGIF, same crew, never the same stream twice.</p><div class="grid">
+<article class="card"><h3>MONDAY</h3><strong>6:00&ndash;8:00pm SAST</strong><p>Kick the week off with FPS chaos with the crew.</p></article>
+<article class="card"><h3>WEDNESDAY</h3><strong>6:00&ndash;8:00pm SAST</strong><p>Midweek madness &mdash; big plays and bigger laughs.</p></article>
+<article class="card"><h3>FRIDAY</h3><strong>6:00&ndash;8:00pm SAST</strong><p>Friday night shenanigans to close out the week.</p></article>
+</div></section>
+<section><h2>WHAT&rsquo;S <span>ON</span></h2><div class="grid">
+<article class="card"><h3>WARZONE</h3><p>Dropping in with the crew for fast, loud, loot-and-shoot chaos &mdash; epic plays one minute, questionable decisions the next.</p></article>
+<article class="card"><h3>GRAY ZONE WARFARE</h3><p>Tactical jungle runs where every corner is a surprise and the meds clutch is never guaranteed.</p></article>
+<article class="card"><h3>NEW-GAME TRY-OUTS</h3><p>Fresh titles get a first run with the crew &mdash; expect blind reactions, banter, and moments nobody planned.</p></article>
+</div></section>
+<section><h2>ABOUT <span>GIELIEGIF</span></h2><p>Welcome to GIELIEGIF&rsquo;s corner of the internet &mdash; <strong>South African FPS chaos</strong>, served neon green and purple. GIELIEGIF streams <strong>Warzone</strong> and <strong>Gray Zone Warfare</strong> with the crew every Monday, Wednesday and Friday, plus new-game try-outs when something fresh drops.</p><p>Pull in, say hello in chat, and follow the chaos &mdash; on Twitch for the live streams, TikTok and YouTube for clips and VODs, and Discord to hang out between streams.</p><div class="grid"><article class="card"><h3>GAMING</h3><p>Games with the crew and whatever madness the lobby throws at us.</p></article><article class="card"><h3>CHAOS</h3><p>No two streams go the same way. That is exactly the point.</p></article><article class="card"><h3>SHENANIGANS</h3><p>Good vibes, big laughs, and GIELIEGIF running the show.</p></article></div>
+<div class="note18"><strong>18+ Heads-up:</strong> streams are for grown-ups &mdash; expect strong language and adult humour alongside the gameplay.</div></section>
+</main>
+<footer><p><strong>GIELIEGIF</strong><br>Gaming &middot; Chaos &middot; Shenanigans &mdash; live Mon / Wed / Fri, 6&ndash;8pm SAST. Follow the chaos.</p><nav class="social" aria-label="Social links"><a href="https://twitch.tv/gieliegif_" target="_blank" rel="noopener">Twitch</a><a href="https://www.tiktok.com/@gieliegif1" target="_blank" rel="noopener">TikTok</a><a href="https://www.youtube.com/@gieliegif_ytt" target="_blank" rel="noopener">YouTube</a><a href="https://discord.gg/PnNw9MvkQ" target="_blank" rel="noopener">Discord</a></nav></footer>
+</div>
+<script>
+(function(){
+function nextStream(){
+var now=new Date();var offset=2*60;var utc=now.getTime()+(now.getTimezoneOffset()*60000);var sast=new Date(utc+(offset*60000));
+var days=[1,3,5];var labels=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
+for(var add=0;add<8;add++){var d=new Date(sast);d.setDate(sast.getDate()+add);d.setHours(18,0,0,0);if(days.indexOf(d.getDay())>-1 && d>sast){return {date:d,utcTime:d.getTime()-(2*60*60000)};}}
+return null;}
+function pad(n){return (n<10?"0":"")+n;}
+function tick(){var n=nextStream();if(!n)return;var diff=n.utcTime-Date.now();if(diff<0)diff=0;
+var dayNames=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+var isToday=new Date().toDateString()===new Date(n.utcTime).toDateString();
+var d=n.date;var nice=dayNames[d.getDay()]+" "+d.getDate()+" "+d.toLocaleString("en",{month:"short"})+" \u00b7 6:00pm SAST";
+document.getElementById("nextText").textContent=(isToday?"Today ":nice)+" \u00b7 "+nice;
+var sec=Math.floor(diff/1000);document.getElementById("d").textContent=Math.floor(sec/86400);document.getElementById("h").textContent=pad(Math.floor(sec%86400/3600));document.getElementById("m").textContent=pad(Math.floor(sec%3600/60));document.getElementById("s").textContent=pad(sec%60);}
+tick();setInterval(tick,1000);
+document.getElementById("playBtn").addEventListener("click",function(){
+var box=document.getElementById("playerBox");box.innerHTML="";
+var f=document.createElement("iframe");f.allowFullscreen=true;f.title="GIELIEGIF on Twitch";
+f.src="https://player.twitch.tv/?channel=gieliegif_&parent=gieliegif-tv.github.io&parent=localhost";
+box.appendChild(f);});
+})();
+</script>
+</body>
+</html>
